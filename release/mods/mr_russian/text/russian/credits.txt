@@ -1,0 +1,723 @@
+#FALLOUT 2: Mutants Rising
+@Nuclear Winter Studios
+
+
+
+#Fallout 2: Mutants Rising
+#Команда разработчиков
+@в алфавитном порядке
+
+
+#ДИЗАЙН
+
+@Координатор проекта
+tygernoot
+
+@Ведущий дизайнер
+Ardent
+
+@Дизайнеры
+Ardent
+Jinx
+skye sken
+tygernoot
+
+@Авторы диалогов
+Angry
+Ardent
+Exile
+Jinx
+skye sken
+Soda
+
+@Дополнительные диалоги
+Chris "CP" Parks
+ColdSpike
+Cunningandvalor
+Dude101
+Gaspard
+Ghouly89
+PJNT
+Scott from the Vault
+SNorth
+TorontRayne
+tygernoot
+Wild Qwerty
+Whatever
+
+#ПРОГРАММИРОВАНИЕ
+
+@Скрипты
+Ardent
+Chris "CP" Parks
+QuantumApprentice
+tygernoot
+
+@Новые игровые возможности
+Ardent
+QuantumApprentice
+tygernoot
+
+@Базовые скрипты спутников
+MIB88
+
+#ГРАФИКА
+
+@Ведущий художник
+.Pixote.
+
+@Карты
+AltraWave7
+Animalize
+.Pixote.
+
+@Дополнительные карты
+Ardent
+Chris "CP" Parks
+tygernoot
+
+@3D-художники
+Continuum
+Equilerex
+Wild_Qwerty
+.Pixote.
+Soda
+
+@Художники говорящих голов
+Continuum
+Eimink
+FMF Team
+Soda
+Ursa
+
+@2D-художники
+Gaspard
+Ghouly89
+Metalspork
+Janice "Sharae" Duke
+skye sken
+Stampedo
+
+@Координатор синхронизации губ
+Soda
+
+@Художники синхронизации губ
+Soda
+Archon
+Ardent
+
+@Дополнительная графика
+Ardent
+Dominion Mod
+Endocore
+Fallout New Vegas
+Fallout Tactics
+Fan Made Fallout
+Lexx
+Lisac2k
+Jesterka and
+Soda
+the BGE team
+Ursa
+X'il
+
+@Особая благодарность
+@за трогов и
+@прочую графику
+Rainman
+and the
+Olympus 2207
+Team
+
+#ЗВУК
+
+@Координаторы озвучки
+Ardent
+Dude101
+
+@Редактор озвучки
+Soda
+
+@Компьютерная озвучка: ElevenLabs
+skye sken
+
+@Музыка
+Eimink
+Screamroot
+Slunk3AM
+Stevie D
+Voytek "Public" Pavlik
+
+@РОЛИ ОЗВУЧИВАЛИ
+
+Brian "Cunningandvalor" Sfinas
+@Рассказчик
+@Захария Маллен
+@Каган
+
+Adam Dravean
+@Кэссиди
+
+Davey "RaidenTheBird" Arnette
+@Терренс
+
+#ВИДЕО
+
+@3D-ролики
+Soda
+
+@2D-ролики
+Soda
+
+@Дополнительный монтаж 2D-роликов
+.Pixote.
+
+#КОНТРОЛЬ КАЧЕСТВА
+
+@Истребление ошибок
+Ardent
+Equilerex
+NovaRain
+Mike
+QuantumApprentice
+tygernoot
+
+@Тестеры
+Ardent
+Chris "CP" Parks
+Dude101
+Eagle-With-Telescope
+Gaspard
+Jinx
+Lexx
+Lutet
+NovaRain
+Mike
+QuantumApprentice
+skye sken
+Soda
+tygernoot
+
+#СВЯЗИ С ОБЩЕСТВЕННОСТЬЮ
+
+Ardent
+Chris "CP" Parks
+Dude101
+Soda
+tygernoot
+
+#УПРАВЛЕНИЕ СБОРКАМИ
+
+tygernoot
+
+#САЙТ
+
+Equilerex
+
+#ВИДНЫЕ УЧАСТНИКИ ПРОШЛЫХ ЛЕТ
+
+Ardent
+Chris "CP" Parks
+ColJack
+Dude101
+SNorth
+Trolle
+
+#Спасибо:
+
+@Поклонникам Fallout
+@SNorth и Trolle за искру, от которой всё началось
+@Chris "CP" Parks за долгие годы работы над проектом
+@Ardent за огромную переработку и бесценное руководство
+@tygernoot за то, что неустанно тащил проект к финишу
+@Odin и NMA за хостинг и всё остальное
+@Сообществу моддеров NMA
+@Equilerex за хостинг нашего второго сайта
+@Fede/dweltvauller за инструмент V.O.C.K
+
+#Особая благодарность:
+
+@Lexx
+
+@NovaRain
+
+@Mike
+
+@Timeslip
+
+@Vennor
+
+
+
+
+
+
+
+
+
+
+
+#КОМАНДА ОРИГИНАЛЬНОГО FALLOUT 2
+
+#ПРОГРАММИРОВАНИЕ
+
+@Ведущий программист
+Jesse Reynolds
+
+@Программисты
+Chris Jones
+Nick Kesting
+Robert Hertenstein 2
+Thomas French
+Chris Holland
+Dan Spitzley
+
+@Дополнительное программирование
+Tim Cain
+John Price
+Michael Bernstein
+
+@Технология роликов
+Paul Edelstein
+
+@Установщик и автозапуск
+Darren Monahan
+
+
+#ГРАФИКА
+
+@Ведущие художники
+Gary Platner
+Tramell Ray Isaac
+
+@Художники
+Robert Collier
+Jeff McAteer
+Brian Menze
+Scott Rodenhizer
+
+@Дополнительная графика
+Aaron Brown
+Peter Kroko
+Michael Sean McCarthy
+Chad Moore
+Eddie Rainwater
+Justin Sweet
+Vance Kovacs
+Tim Donley
+
+@Художники-стажёры
+Charles M. Gregory
+Daniel Jacobs
+John Jacobs
+Karel Jacobs
+Christopher Jones
+Benc Orpak
+Adoni Torres
+
+@Графика оригинальной игры
+Jason Anderson
+Leonard Boyarsky
+Michael Dean
+Sharon Shellman
+
+
+#ДИЗАЙН
+
+@Ведущие дизайнеры
+Feargus Urquhart
+Matthew J. Norton
+
+@Дизайнеры
+Jason G. Suinn
+John Deiley
+Chris Avellone
+David "Zeb" Cook
+Dave Hendee
+Colin McComb
+
+@Технический дизайнер
+Scott Everts
+
+@Дизайнеры уровней
+John Deiley
+Scott Everts
+Jason G. Suinn
+
+@Дополнительный дизайн
+Robert Hertenstein 2
+Nick Kesting
+Fred Hatch
+
+@Дизайн и диалоги
+Mark O'Green
+
+@Дизайн оригинальной игры
+Tim Cain
+Leonard Boyarsky
+Jason Anderson
+Jason Taylor
+Scott Campbell
+
+@Дизайн игровой системы SPECIAL
+Chris Taylor
+Tim Cain
+Jess Heinig
+Feargus Urquhart
+
+
+#ПРОИЗВОДСТВО
+
+@Директор подразделения
+Feargus Urquhart
+
+@Продюсеры
+Eric Demilt
+Feargus Urquhart
+
+@Помощники продюсеров
+Fred Hatch
+Douglas Avery
+
+@Помощник директора подразделения
+Jeremy Barnes
+
+@Координаторы синхронизации губ
+Jason G. Suinn
+Dave Hendee
+
+@Художники синхронизации губ
+Douglas Avery
+Chris Benson
+David "Zeb" Cook
+Jacob Devore
+Kenneth Lee
+Colin McComb
+
+
+
+#КОНТРОЛЬ КАЧЕСТВА
+
+@Директор по контролю качества
+Chad Allison
+
+@Менеджеры контроля качества
+Steve Victory
+Colin Totman
+
+@Руководители проекта версии для ПК
+Greg "Moose" Baumeister
+Steve McLafferty
+Darrell Jones
+
+@Старшие тестеры версии для ПК
+Dennis Presnell
+Chad Nicholas
+Dave Simon
+
+@Тестеры версии для ПК
+Ed Hyland
+Dany Martinez
+WR Saunders
+Rodney Smith
+Tony Piccoli
+David Maldonado
+Dan Levin
+Eric Pribish
+Scott Warner
+Derek Johnson
+Tim Anderson
+Primo Pulanco
+Jeremy Ray
+Jeremy Seely
+Henry Lee
+Scott Humphreys
+
+@Менеджер по совместимости
+Frank Pimentel
+
+@Старший техник информационных систем
+Bill Delk
+
+@Техник информационных систем
+Tom Quast
+
+@Администратор базы данных контроля качества
+Steve Cabiness
+
+@Техники по совместимости
+Derek Gibbs
+John Parker
+Ed Robles
+Louie Iturzaeta
+
+
+
+#ЗВУК
+
+@Звукорежиссёр
+Charles Deenen
+
+@Мастеринг звука
+Craig Duman
+
+@Режиссёр озвучки
+Jamie Thomason
+
+@Координатор озвучки
+Julie Morgavi
+
+@Руководитель озвучки
+Chris Borders
+
+@Редакторы озвучки
+Frank Szick
+Kevin Frayser
+Ron Valdez
+
+@Озвучка записана в студии Marc Graue
+
+@Звуковой дизайн
+Paul Menichini
+Tim Walston
+
+@Звуковой дизайн роликов
+David Farmer
+
+@Сведение звука роликов
+Charles Deenen
+
+@Сведено в Dolby [TM] Surround в Interplay Audio
+
+@Администратор звукового отдела
+Gloria Soto
+
+@Дополнительный звуковой дизайн
+Larry Peacock
+Weddington
+EFX
+Eight Ball Sound
+Charles Deenen
+
+@Звукоинженеры озвучки
+Wes Smith
+Julian Cook
+of Marc Graue Studios
+
+@Музыка
+Mark Morgan
+@для
+Four Bars Intertainment
+@и
+Rick Jackson
+
+@Продюсер озвучки
+Fred Hatch
+
+
+@РОЛИ ОЗВУЧИВАЛИ
+
+Charlie Adler
+@Гарольд
+
+Ron Perlman
+@Рассказчик
+
+Dwight Schultz
+@Хакунин
+
+Jason Marsden
+@Майрон
+
+Cree Summer
+@Линетт
+
+Kevin Michael Richardson
+@Офицер связи
+
+Peter Jason
+@Сержант-инструктор
+
+Peter Jason
+@Привратник
+
+Flo DiRe
+@Старейшина
+
+Tress MacNeille
+@Танди
+
+Greg Eagles
+@Сулик
+
+Michael Dorn
+@Маркус
+
+Michael Dorn
+@Фрэнк Хорриган
+
+Jeffrey Jones
+@Президент
+
+
+
+"A KISS TO BUILD A DREAM ON"
+@Исполняет Луи Армстронг
+@Предоставлено GRP Records
+@По лицензии UNIVERSAL MUSIC SPECIAL MARKETS
+
+"A KISS TO BUILD A DREAM ON"
+@Авторы: Берт Калмар, Гарри Руби и Оскар Хаммерстайн II
+@(C) 1935, 1951 renewed 1963, 1979 METRO GOLDWYN MAYER, INC.
+@Права переданы EMI CATALOGUE PARTNERSHIP
+@Всеми правами управляет EMI MILLER CATALOG INC.
+@Все права защищены. Международное авторское право.
+@Используется с разрешения.
+
+@ВНИМАНИЕ: федеральный закон об авторском праве
+@запрещает копировать и воспроизводить эту программу
+@или любые её части без письменного разрешения
+@владельца авторских прав.
+
+
+#ВИДЕО
+
+@Видеоуслуги
+Dave Cravens
+Stephen Miller
+Bill Stoudt
+Dan Williams
+
+
+#МАРКЕТИНГ
+
+@Директор по маркетингу
+Paul Sackman
+
+@Менеджеры по маркетингу
+Mike Markin
+Greg Peterson
+
+@Младший менеджер по маркетингу
+Greg Bauman
+
+@Менеджер по связям с общественностью
+Krys Card
+
+@Менеджеры по трафику
+Thom Dohner
+Paul Naftalis
+
+
+
+
+@Спасибо
+@(Dave H.) Немытым селянам, семье Дайер,
+@Jamba Juice, The Tick, Southpark;  (Chris A.) моему «приятелю»
+@Туи Дэнгу, Эйлин Су, маме и папе Авеллон;  (t.ray)
+@моей матери, отцу, сыну и брату и всем
+@моим обожателям, купившим эту игру;  (Rob H.)
+@Бекки Уорнер и Билли Райдер;  (Matt N.) Meine
+@DieMonika und der kater;  (Jesse R.) «Папе:
+@ты вдохновлял меня всю жизнь. Мне тебя
+@всегда не хватает».
+
+@Особая благодарность:
+@Участникам форумов Fallout и Fallout 2.
+@Спасибо за отзывы, предложения и прочую эзотерику!
+@Видеокомнате Interplay за работу далеко
+@за пределами долга!
+
+@Fallout 2 представили вам Interplay Productions,
+@команда Fallout 2, буква Q и числа 42 и 20.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@Ладно, хорошо, раз уж вам так надо...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@Вы нашли особо секретные встречи?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@Ищите дальше...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@Может, найдёте Мальтийского сокола?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@Ха! Развлекайтесь...
